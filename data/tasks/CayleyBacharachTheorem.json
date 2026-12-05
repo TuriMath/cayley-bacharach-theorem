@@ -1,0 +1,25 @@
+{
+  "slug": "CayleyBacharachTheorem",
+  "issue": "TuriMath/cayley-bacharach-theorem#1",
+  "tier": 3,
+  "source": "Wikipedia, \"Cayley–Bacharach theorem\" (original form); Eisenbud–Green–Harris, Bull. AMS 33 (1996), Thm CB3",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 4},
+  "mathlib_lemmas": [
+    "MvPolynomial.vanishingIdeal_zeroLocus_eq_radical",
+    "UniqueFactorizationMonoid.irreducible_iff_prime",
+    "DirectSum.coe_decompose_mul_of_left_mem_of_le",
+    "MvPolynomial.IsHomogeneous.eval_smul",
+    "MvPolynomial.funext",
+    "Polynomial.eq_zero_of_natDegree_lt_card_of_eval_eq_zero",
+    "Polynomial.eq_zero_of_infinite_isRoot",
+    "IsAlgClosed.exists_root",
+    "crossProduct_ne_zero_iff_linearIndependent",
+    "Matrix.exists_mulVec_eq_zero_iff"
+  ],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Bezout-free proof following Reid (Undergraduate Algebraic Geometry, section 2). Mathlib has no Bezout for plane curves, so: (1) line lemma by restricting a form to a line and counting roots; (2) divisibility by an irreducible form via Mathlib's Nullstellensatz (vanishing on the zero set => divisible), with homogeneous cofactors from the graded decomposition; (3) conic lemma (7 common points of an irreducible conic and a cubic => conic divides cubic) by parametrizing the conic with lines through one point, a degree-6 polynomial with 7 roots; (4) eight points with no 4 collinear and no 7 on a conic: any 3 cubics through them are dependent (Reid's case analysis); (5) the nine intersection points satisfy those conditions since otherwise C1, C2 would share a line or conic and meet in infinitely many points; C1, C2 independent by a root-counting argument on a line avoiding the nine points. Proved statement B then transferred to A via Equiv. First turn spent planning; the line lemma came next; the rest was built from a sorry'd blueprint, with Conic, Reid and the final assembly proved in parallel."
+}
