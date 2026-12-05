@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+141790713a67338c5ab352692f4cda7ba41bd239a2a4a01eddd0178498f02aa6  Theorems/CayleyBacharachTheorem/A.lean
+fcc696555b8564bbe87edf058ebae8e19a8c09f3e7abfc3e51c29a8fd5ea8a48  Theorems/CayleyBacharachTheorem/B.lean
+6f98014ac799750a0daa71e56bbaef745ec18efc658dddbbb1b734f3a369007f  Theorems/CayleyBacharachTheorem/Equiv.lean
